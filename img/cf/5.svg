@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560"><rect width="560" height="560" fill="#e4dccf"/>
+  <line x1="280" y1="70" x2="280" y2="500" stroke="#8a3b45" stroke-width="2" stroke-dasharray="8 7"/>
+  <line x1="60" y1="306.56" x2="500" y2="306.56" stroke="#2b2420" stroke-opacity=".35" stroke-dasharray="6 6"/>
+  <line x1="60" y1="343.46" x2="500" y2="343.46" stroke="#2b2420" stroke-opacity=".35" stroke-dasharray="6 6"/>
+  <g transform="translate(262,300) scale(-.82,.82)"><path d="M0,66 C50,28 120,6 175,8 C225,10 270,30 300,52 C250,44 215,40 170,40 C110,42 50,62 0,90 Z" fill="#5a4338" fill-opacity=".25" stroke="#5a4338" stroke-width="2.4"/></g><g transform="translate(298,300) scale(.82,.82)"><path d="M0,66 C50,28 120,6 175,8 C225,10 270,30 300,52 C250,44 215,40 170,40 C110,42 50,62 0,90 Z" fill="#5a4338" fill-opacity=".25" stroke="#5a4338" stroke-width="2.4"/></g>
+  <circle cx="118.5" cy="306.56" r="6" fill="#8a3b45"/><circle cx="441.5" cy="306.56" r="6" fill="#8a3b45"/>
+  <path d="M118.5 400 H280 H441.5" stroke="#8a3b45" stroke-width="2" fill="none"/>
+  <path d="M118.5 392 v16 M441.5 392 v16 M280 392 v16" stroke="#8a3b45" stroke-width="2"/>
+  </svg>

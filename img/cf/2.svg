@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560"><rect width="560" height="560" fill="#e4dccf"/>
+  <line x1="130" y1="90" x2="130" y2="470" stroke="#2b2420" stroke-opacity=".35" stroke-dasharray="6 6"/>
+  <line x1="430" y1="90" x2="430" y2="470" stroke="#2b2420" stroke-opacity=".35" stroke-dasharray="6 6"/>
+  <line x1="305" y1="90" x2="305" y2="470" stroke="#2b2420" stroke-opacity=".35" stroke-dasharray="6 6"/>
+  <g transform="translate(130,240)"><path d="M0,66 C50,28 120,6 175,8 C225,10 270,30 300,52 C250,44 215,40 170,40 C110,42 50,62 0,90 Z" fill="#5a4338" fill-opacity=".22" stroke="#5a4338" stroke-width="2"/></g>
+  <polygon points="130,318 305,248 430,292" fill="none" stroke="#8a3b45" stroke-width="2.4"/>
+  <line x1="130" y1="318" x2="430" y2="292" stroke="#8a3b45" stroke-width="1.6" stroke-dasharray="3 5"/>
+  <g><circle cx="130" cy="356" r="15" fill="#efe9e1" stroke="#8a3b45" stroke-width="2"/><text x="130" y="362" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#8a3b45">1</text></g><g><circle cx="305" cy="212" r="15" fill="#efe9e1" stroke="#8a3b45" stroke-width="2"/><text x="305" y="218" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#8a3b45">2</text></g><g><circle cx="436" cy="258" r="15" fill="#efe9e1" stroke="#8a3b45" stroke-width="2"/><text x="436" y="264" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#8a3b45">3</text></g><g><circle cx="304" cy="326" r="15" fill="#efe9e1" stroke="#8a3b45" stroke-width="2"/><text x="304" y="332" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#8a3b45">4</text></g><g><circle cx="194" cy="346" r="15" fill="#efe9e1" stroke="#8a3b45" stroke-width="2"/><text x="194" y="352" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#8a3b45">5</text></g>
+  <path d="M130 470 H430" stroke="#2b2420" stroke-opacity=".5"/>
+  </svg>
